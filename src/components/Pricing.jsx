@@ -80,7 +80,7 @@ export default function Pricing() {
             {/* CTA Button */}
             <div className="mt-auto">
               <a
-                href="https://www.asaas.com/c/7enqypakle2p2gh0"
+                href="https://pay.kiwify.com.br/rM5202I"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full py-4 rounded-xl text-center text-sm font-bold text-white bg-white/5 hover:bg-white/10 border border-white/10 active:scale-95 transition-all duration-300 cursor-pointer"
@@ -88,7 +88,7 @@ export default function Pricing() {
                 Assinar Plano Flexível
               </a>
               <span className="block text-center text-[10px] text-slate-500 mt-3">
-                Cancele quando quiser. Pagamento via Asaas.
+                Cancele quando quiser. Pagamento via Kiwify.
               </span>
             </div>
           </div>
@@ -155,7 +155,7 @@ export default function Pricing() {
             {/* CTA Button */}
             <div className="mt-auto">
               <a
-                href="https://www.asaas.com/c/m6qanpfwxmofmj7t"
+                href="https://pay.kiwify.com.br/7dyP3d9"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full py-4 rounded-xl text-center text-sm font-bold text-black bg-white hover:bg-slotty-orange hover:text-white border border-white hover:border-slotty-orange active:scale-95 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.25)] hover:shadow-[0_0_30px_rgba(171,66,0,0.6)] cursor-pointer"
@@ -163,7 +163,7 @@ export default function Pricing() {
                 Garantir Plano Pro Semestral
               </a>
               <span className="block text-center text-[10px] text-slate-500 mt-3">
-                Sem taxa de adesão. Pagamento via Asaas.
+                Sem taxa de adesão. Pagamento via Kiwify.
               </span>
             </div>
           </div>
