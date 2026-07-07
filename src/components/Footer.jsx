@@ -63,9 +63,9 @@ export default function Footer() {
           </div>
 
           {/* Right Columns: Links */}
-          <div className="md:col-span-4 grid grid-cols-2 gap-8">
+          <div className="md:col-span-4 flex md:justify-end">
             {/* Explore */}
-            <div className="space-y-4">
+            <div className="space-y-4 min-w-[120px]">
               <span className="text-xs font-bold text-white/40 uppercase tracking-widest block">Explorar</span>
               <ul className="space-y-2.5 text-xs sm:text-sm">
                 <li>
@@ -85,22 +85,6 @@ export default function Footer() {
                 </li>
               </ul>
             </div>
-
-            {/* Socials */}
-            <div className="space-y-4">
-              <span className="text-xs font-bold text-white/40 uppercase tracking-widest block">Redes Sociais</span>
-              <ul className="space-y-2.5 text-xs sm:text-sm">
-                <li>
-                  <a href="#" className="text-slate-400 hover:text-white transition-colors">Instagram</a>
-                </li>
-                <li>
-                  <a href="#" className="text-slate-400 hover:text-white transition-colors">LinkedIn</a>
-                </li>
-                <li>
-                  <a href="#" className="text-slate-400 hover:text-white transition-colors">WhatsApp</a>
-                </li>
-              </ul>
-            </div>
           </div>
 
         </div>
@@ -111,8 +95,8 @@ export default function Footer() {
             <span>© {currentYear} SLOTTY STUDIO. TODOS OS DIREITOS RESERVADOS.</span>
           </div>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-white transition-colors">TERMOS DE USO</a>
-            <a href="#" className="hover:text-white transition-colors">POLÍTICA DE PRIVACIDADE</a>
+            <a href="/termos.html" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">TERMOS DE USO</a>
+            <a href="/privacidade.html" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">POLÍTICA DE PRIVACIDADE</a>
           </div>
         </div>
 
