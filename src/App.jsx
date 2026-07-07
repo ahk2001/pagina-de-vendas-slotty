@@ -8,6 +8,7 @@ import Showcase from './components/Showcase'
 import Pricing from './components/Pricing'
 import FAQ from './components/FAQ'
 import Footer from './components/Footer'
+import CookieConsent from './components/CookieConsent'
 
 export default function App() {
   return (
@@ -41,6 +42,9 @@ export default function App() {
 
       {/* Rodapé e Selos de Segurança */}
       <Footer />
+
+      {/* Popup de Consentimento de Cookies e Termos */}
+      <CookieConsent />
     </div>
   )
 }
