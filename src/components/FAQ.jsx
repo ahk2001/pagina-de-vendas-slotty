@@ -27,7 +27,7 @@ export default function FAQ() {
     },
     {
       question: 'Quais as formas de pagamento aceitas?',
-      answer: 'Aceitamos cartão de crédito ou Pix. Os pagamentos são processados com total segurança através do Asaas, garantindo tranquilidade nas transações.',
+      answer: 'Aceitamos cartão de crédito ou Pix. Os pagamentos são processados com total segurança através da Kiwify, garantindo tranquilidade nas transações.',
     },
   ]
 

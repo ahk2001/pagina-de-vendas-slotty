@@ -33,7 +33,7 @@ export default function App() {
       {/* Seção Showcase de Exemplos de Sites Grátis */}
       <Showcase />
 
-      {/* Seção de Planos (Assinatura Asaas) */}
+      {/* Seção de Planos (Assinatura Kiwify) */}
       <Pricing />
 
       {/* FAQ (Perguntas Frequentes) */}
