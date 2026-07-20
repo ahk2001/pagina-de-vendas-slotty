@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { ExternalLink, Sparkles, Zap, ArrowUpRight } from 'lucide-react'
 import bierebarbaPreview from '../assets/bierebarba_preview.png'
 import vorastudioPreview from '../assets/vorastudio_preview.png'
+import kryptoncarPreview from '../assets/kryptoncar_preview.png'
 
 export default function Showcase() {
   const sites = [
@@ -30,6 +31,19 @@ export default function Showcase() {
       accentColor: 'from-[#a855f7] to-[#6366f1]',
       borderColor: 'rgba(168, 85, 247, 0.25)',
       glowColor: 'rgba(168, 85, 247, 0.15)'
+    },
+    {
+      id: 'kryptoncar',
+      title: 'Kripton Car',
+      tagline: 'Estética Automotiva Premium',
+      url: 'https://kryptoncar.vercel.app/',
+      image: kryptoncarPreview,
+      description: 'O mercado de estética automotiva exige altíssimo impacto visual e sensação de exclusividade. O site do Kripton Car combina um design dark industrial de elite com transições modernas para transmitir precisão, brilho e o cuidado detalhado que carros de alto padrão merecem.',
+      features: ['Estética Automotiva de Elite', 'Design Dark Industrial', 'Transições Suaves e Modernas', 'Foco em Agendamento de Serviços'],
+      tech: ['React / Vite', 'Vanilla CSS', 'Efeitos Especiais'],
+      accentColor: 'from-[#f97316] to-[#64748b]',
+      borderColor: 'rgba(249, 115, 22, 0.25)',
+      glowColor: 'rgba(249, 115, 22, 0.15)'
     }
   ]
 
@@ -150,9 +164,9 @@ export default function Showcase() {
         </div>
 
         {/* Grid de Cards dos Sites */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-          {sites.map((site) => (
-            <ShowcaseCard key={site.id} site={site} />
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+          {sites.map((site, index) => (
+            <ShowcaseCard key={site.id} site={site} index={index} />
           ))}
         </div>
         
@@ -161,7 +175,7 @@ export default function Showcase() {
   )
 }
 
-function ShowcaseCard({ site }) {
+function ShowcaseCard({ site, index }) {
   const [rotate, setRotate] = useState({ x: 0, y: 0 })
   const [spotlight, setSpotlight] = useState({ x: 0, y: 0, opacity: 0 })
   const [isVisible, setIsVisible] = useState(false)
@@ -246,8 +260,8 @@ function ShowcaseCard({ site }) {
     setTranslateY(0)
   }
 
-  // Determinar a classe de animação com base no site
-  const animStyleClass = site.id === 'bierebarba' 
+  // Determinar a classe de animação com base no índice
+  const animStyleClass = index % 2 === 0 
     ? 'showcase-card-animate-left' 
     : 'showcase-card-animate-right'
 
