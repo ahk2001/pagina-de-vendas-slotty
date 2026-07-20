@@ -8,7 +8,7 @@ export default function Showcase() {
   const sites = [
     {
       id: 'bierebarba',
-      title: 'Bière & Barba',
+      title: 'Bier & Barba',
       tagline: 'Barbearia & Pub de Alta Costura',
       url: 'https://bierebarba.vercel.app/',
       image: bierebarbaPreview,
